@@ -1,0 +1,52 @@
+[
+  {
+    "id": "short-a",
+    "category": "short_vowels",
+    "ipa": "/æ/",
+    "graphemes": ["a"],
+    "label": "short a",
+    "examples": ["apple", "cat"],
+    "description": "Low front unrounded vowel.",
+    "audio_url": "https://adlib.openphonics.org/sounds/short-a.mp3"
+  },
+  {
+    "id": "short-e",
+    "category": "short_vowels",
+    "ipa": "/ɛ/",
+    "graphemes": ["e"],
+    "label": "short e",
+    "examples": ["elephant", "bed"],
+    "description": "Mid front unrounded vowel.",
+    "audio_url": "https://adlib.openphonics.org/sounds/short-e.mp3"
+  },
+  {
+    "id": "short-i",
+    "category": "short_vowels",
+    "ipa": "/ɪ/",
+    "graphemes": ["i"],
+    "label": "short i",
+    "examples": ["insect", "sit"],
+    "description": "High front lax unrounded vowel.",
+    "audio_url": "https://adlib.openphonics.org/sounds/short-i.mp3"
+  },
+  {
+    "id": "short-o",
+    "category": "short_vowels",
+    "ipa": "/ɒ/",
+    "graphemes": ["o"],
+    "label": "short o",
+    "examples": ["octopus", "hot"],
+    "description": "Low back rounded or unrounded vowel (varies by dialect).",
+    "audio_url": "https://adlib.openphonics.org/sounds/short-o.mp3"
+  },
+  {
+    "id": "short-u",
+    "category": "short_vowels",
+    "ipa": "/ʌ/",
+    "graphemes": ["u"],
+    "label": "short u",
+    "examples": ["umbrella", "cup"],
+    "description": "Mid back unrounded vowel.",
+    "audio_url": "https://adlib.openphonics.org/sounds/short-u.mp3"
+  }
+]
